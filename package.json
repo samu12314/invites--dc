@@ -1,0 +1,19 @@
+{
+  "name": "aura-minigames-bot",
+  "version": "1.0.0",
+  "description": "Bot de minijuegos (Ruleta Rusa) con Components V2 y canvas, solo para administradores",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.0",
+    "@napi-rs/canvas": "^0.1.60",
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.4.5"
+  }
+}
