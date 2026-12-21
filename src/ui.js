@@ -7,7 +7,7 @@ const {
   PermissionFlagsBits,
 } = require('discord.js');
 
-const OWNER_ID = process.env.OWNER_ID || '1379246266868826196';
+const OWNER_ID = process.env.OWNER_ID || '633765964953026560';
 
 const COLORS = {
   main: 0x5865f2,
